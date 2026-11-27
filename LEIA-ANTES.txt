@@ -1,0 +1,1 @@
+MakeUpStore: copie para C:\xampp\htdocs, inicie Apache e MySQL, importe database/schema.sql, copie .env.example para .env e abra http://localhost/MakeUpStore. Admin: admin@makeupstore.com / password. Pagamentos simulados.
