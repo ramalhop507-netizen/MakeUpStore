@@ -1,0 +1,6 @@
+APP_NAME=MakeUpStore
+APP_URL=/MakeUpStore
+DB_HOST=127.0.0.1
+DB_NAME=makeupstore
+DB_USER=root
+DB_PASS=
